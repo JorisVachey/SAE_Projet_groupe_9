@@ -1,5 +1,8 @@
-# SAE_Projet_groupe_9
-Git de la sae projet 
+# Oumami 
+
+Création d'un site web CRUD de gestion de commandes. Avec gestion des droits administrateur/visiteur
+
+Équipe de développement 
 -- Vachey Joris
 -- Boissel Gauthier
 -- Audor Etienne
